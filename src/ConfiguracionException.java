@@ -1,7 +1,9 @@
-package PACKAGE_NAME;
+public class ConfiguracionException extends Exception {
+    public ConfiguracionException(String message) {
+        super(message);
+    }
 
-public class ConfiguracionException extends RuntimeException {
-  public ConfiguracionException(String message) {
-    super(message);
-  }
+    public ConfiguracionException(String message, Throwable cause) {
+        super(message, cause);
+    }
 }
