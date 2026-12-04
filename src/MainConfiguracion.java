@@ -64,6 +64,7 @@ public class MainConfiguracion {
         }
 
     }
+
     /*
     * Primera pregunta
     * Es una excepción que contiene otra excepción como causa.
