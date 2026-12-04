@@ -41,7 +41,6 @@ public class MainConfiguracion {
             }
         }
 
-
         // PRUEBA 3: Puerto fuera del rango
 
         try {
@@ -62,7 +61,6 @@ public class MainConfiguracion {
                 System.out.println("No tiene causa.");
             }
         }
-
     }
 
     /*
